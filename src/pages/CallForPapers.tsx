@@ -191,9 +191,9 @@ export default function CallForPapers() {
                     </td>
                   </tr>
                   <tr className="hover:bg-gray-50 transition-colors">
-                    <td className="px-6 py-4 text-gray-900 font-medium">Registration Opens</td>
-                    <td className="px-6 py-4 text-gray-700">
-                      Opening Soon
+                    <td className="px-6 py-4 text-gray-900 font-medium">Registration</td>
+                    <td className="px-6 py-4 text-gray-700 font-semibold">
+                      Open Now (Early Bird until October 15, 2026)
                     </td>
                   </tr>
                   <tr className="hover:bg-gray-50 transition-colors">

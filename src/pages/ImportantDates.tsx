@@ -144,10 +144,11 @@ export default function ImportantDates() {
                 </div>
               </div>
               <div className="text-center">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">Registration Opens</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">Registration</h3>
                 <p className="text-gray-600 mb-4">Early Bird Rates</p>
                 <div className="bg-white p-4 border border-[#492B6F]">
-                  <p className="text-2xl font-bold text-[#492B6F]">Opening Soon</p>
+                  <p className="text-2xl font-bold text-[#492B6F]">Open Now</p>
+                  <p className="text-gray-600">Early Bird until October 15, 2026</p>
                 </div>
               </div>
             </div>

@@ -6,8 +6,8 @@ interface Category {
   name: string;
   earlyBird: string;
   regular: string;
-  earlyBirdUSD?: string;
-  regularUSD?: string;
+  earlyBirdApprox?: string;
+  regularApprox?: string;
   description: string;
   icon: 'AcademicCap' | 'UserGroup' | 'Briefcase';
   save: string;
@@ -89,28 +89,28 @@ export default function Registration() {
     },
     'intl-gala': {
       title: "International Participants (Including Gala Dinner)",
-      currency: "LKR",
-      notes: "Includes access to all conference sessions, conference materials, and the exclusive conference Gala Dinner. Approximate USD equivalents are shown for reference (1 USD ≈ 320 LKR).",
+      currency: "USD",
+      notes: "Includes access to all conference sessions, conference materials, and the exclusive conference Gala Dinner. Approximate LKR equivalents are shown for reference (1 USD ≈ 320 LKR).",
       categories: [
         {
           name: "Student Participant",
-          earlyBird: "32,000",
-          regular: "48,000",
-          earlyBirdUSD: "100",
-          regularUSD: "150",
+          earlyBird: "100",
+          regular: "150",
+          earlyBirdApprox: "LKR 32,000",
+          regularApprox: "LKR 48,000",
           description: "Valid student identity proof is required during registration.",
           icon: "AcademicCap",
-          save: "16,000"
+          save: "50"
         },
         {
           name: "Regular Participant",
-          earlyBird: "48,000",
-          regular: "64,000",
-          earlyBirdUSD: "150",
-          regularUSD: "200",
+          earlyBird: "150",
+          regular: "200",
+          earlyBirdApprox: "LKR 48,000",
+          regularApprox: "LKR 64,000",
           description: "For professionals, researchers, industry experts, and academic faculty members.",
           icon: "Briefcase",
-          save: "16,000"
+          save: "50"
         }
       ]
     }
@@ -140,7 +140,7 @@ export default function Registration() {
 
             <div className="text-center mb-12">
               <span className="inline-block bg-[#492B6F] text-white font-semibold px-6 py-2.5 text-sm tracking-wide shadow-md">
-                Registration will open soon
+                Registration is now open – Early Bird rates available until 15 October 2026
               </span>
             </div>
 
@@ -226,8 +226,8 @@ export default function Registration() {
                           <span className="text-lg font-extrabold text-[#492B6F]">
                             {activeGroup.currency} {cat.earlyBird}
                           </span>
-                          {cat.earlyBirdUSD && (
-                            <span className="block text-xs text-gray-500 mt-0.5">≈ USD {cat.earlyBirdUSD}</span>
+                          {cat.earlyBirdApprox && (
+                            <span className="block text-xs text-gray-500 mt-0.5">≈ {cat.earlyBirdApprox}</span>
                           )}
                         </div>
                         <div className="bg-gray-50 p-3.5 border border-gray-200/60">
@@ -235,8 +235,8 @@ export default function Registration() {
                           <span className="text-lg font-bold text-gray-800">
                             {activeGroup.currency} {cat.regular}
                           </span>
-                          {cat.regularUSD && (
-                            <span className="block text-xs text-gray-500 mt-0.5">≈ USD {cat.regularUSD}</span>
+                          {cat.regularApprox && (
+                            <span className="block text-xs text-gray-500 mt-0.5">≈ {cat.regularApprox}</span>
                           )}
                         </div>
                       </div>
@@ -285,7 +285,7 @@ export default function Registration() {
                 * A registering author can submit a maximum of 3 papers (Local undergraduate category is limited to only one submission).
               </p>
               <p>
-                * Additional paper fee: 32,000 LKR (≈ USD 100) for international participants / 7,500 LKR for local participants.
+                * Additional paper fee: 100 USD (≈ 32,000 LKR) for international participants / 7,500 LKR for local participants.
               </p>
               <p className="text-[#492B6F] font-bold">
                 * Authors are expected to present their papers in person. Under exceptional circumstances, online presentations may be permitted with the prior approval of the Organizing Committee.
@@ -343,15 +343,23 @@ export default function Registration() {
             <div className="text-center bg-gradient-to-r from-[#492B6F]/10 to-white p-10 border-2 border-[#492B6F]/30">
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Ready to Register?</h3>
               <p className="text-gray-700 mb-6">
-                Click the button below to complete your registration through our conference management system.
+                Access your paper details through our conference management system, and complete your conference registration using the registration form.
               </p>
-              <ExternalLink
-                href="https://scale.uom.lk/conftool/"
-                target="_self"
-                className="inline-block bg-[#492B6F] text-white px-10 py-4 hover:bg-[#492B6F]/90 transition-colors font-semibold text-lg shadow-lg"
-              >
-                Register Now
-              </ExternalLink>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <ExternalLink
+                  href="https://scale.uom.lk/conftool/"
+                  target="_self"
+                  className="inline-block bg-[#492B6F] text-white px-10 py-4 hover:bg-[#492B6F]/90 transition-colors font-semibold text-lg shadow-lg"
+                >
+                  Access Your Paper Details
+                </ExternalLink>
+                <ExternalLink
+                  href="https://forms.gle/HSQzD5YT33cZ9CiF6"
+                  className="inline-block border-2 border-[#492B6F] text-[#492B6F] px-10 py-4 hover:bg-[#492B6F] hover:text-white transition-colors font-semibold text-lg"
+                >
+                  Conference Registration
+                </ExternalLink>
+              </div>
             </div>
           </div>
         </div>
