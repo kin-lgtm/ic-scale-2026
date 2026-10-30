@@ -67,6 +67,9 @@ export default function Footer() {
           <p className="mt-2">
             Hosted by the Department of Transport Management and Logistics Engineering, University of Moratuwa, Sri Lanka
           </p>
+          <p className="mt-4 text-xs text-gray-500">
+            Developed by BuildUPS
+          </p>
         </div>
       </div>
     </footer>

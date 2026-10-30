@@ -456,19 +456,35 @@ export default function About() {
             </div>
           </div>
 
-          {/* Technical Co-Sponsorship */}
+          {/* Collaborating Faculties & Technical Partners */}
           <div className="max-w-6xl mx-auto">
-            <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">Technical Co-Sponsorship</h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="bg-white p-2 shadow-md flex items-center justify-center min-h-[220px]">
+            <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">Technical Partners</h3>
+            <div className="flex flex-wrap justify-center gap-6">
+              <div className="bg-white p-6 shadow-md flex flex-col items-center justify-center gap-3 min-h-[220px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)]">
+                <img src="/uom-logo.png" alt="Faculty of Graduate Studies" className="w-28 h-28 md:w-32 md:h-32 object-contain" />
+                <div className="text-center">
+                  <span className="block text-sm font-semibold text-gray-700">Faculty of Graduate Studies</span>
+                  <span className="block text-xs text-gray-500">University of Moratuwa</span>
+                </div>
+              </div>
+
+              <div className="bg-white p-6 shadow-md flex flex-col items-center justify-center gap-3 min-h-[220px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)]">
+                <img src="/uom-logo.png" alt="Faculty of Engineering" className="w-28 h-28 md:w-32 md:h-32 object-contain" />
+                <div className="text-center">
+                  <span className="block text-sm font-semibold text-gray-700">Faculty of Engineering</span>
+                  <span className="block text-xs text-gray-500">University of Moratuwa</span>
+                </div>
+              </div>
+
+              <div className="bg-white p-2 shadow-md flex items-center justify-center min-h-[220px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)]">
                 <img src="/images/STL.png" alt="Society of Transport and Logistics" className="w-40 h-40 md:w-44 md:h-44 object-contain" />
               </div>
 
-              <div className="bg-white shadow-md flex items-center justify-center min-h-[220px]">
+              <div className="bg-white shadow-md flex items-center justify-center min-h-[220px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)]">
                 <img src="/images/ieee_tems_uom_logo.jfif" alt="IEEE TEMS" className="w-60 h-60 md:w-64 md:h-64 object-contain" />
               </div>
 
-              <div className="bg-white shadow-md flex items-center justify-center min-h-[220px]">
+              <div className="bg-white shadow-md flex items-center justify-center min-h-[220px] w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1rem)]">
                 <img src="/images/scolo.png" alt="SCOLO" className="w-60 h-60 md:w-64 md:h-64 object-contain" />
               </div>
             </div>

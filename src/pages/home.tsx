@@ -8,7 +8,8 @@ export default function Home() {
   const sectionSpringer = useScrollAnimation();
 
   const partnerLogos = [
-    { src: "/uom-logo.png", alt: "University of Moratuwa", height: "h-20" },
+    { src: "/uom-logo.png", alt: "University of Moratuwa", height: "h-20", label: "Faculty of Graduate Studies", sublabel: "University of Moratuwa" },
+    { src: "/uom-logo.png", alt: "University of Moratuwa", height: "h-20", label: "Faculty of Engineering", sublabel: "University of Moratuwa" },
     { src: "/springer-logo.png", alt: "Springer", height: "h-24" },
     { src: "/images/STL.png", alt: "Society of Transport and Logistics", height: "h-20" },
     { src: "/images/ieee_tems_logo.jfif", alt: "IEEE TEMS", height: "h-12" },
@@ -90,12 +91,25 @@ export default function Home() {
           <div className="overflow-hidden">
             <div className="flex items-center w-max animate-marquee">
               {[...partnerLogos, ...partnerLogos].map((logo, index) => (
-                <img
-                  key={index}
-                  src={logo.src}
-                  alt={logo.alt}
-                  className={`${logo.height} w-auto object-contain grayscale opacity-60 hover:opacity-100 hover:grayscale-0 transition-all duration-300 shrink-0 mx-10`}
-                />
+                <div key={index} className="flex items-center shrink-0 mx-10 gap-3">
+                  <img
+                    src={logo.src}
+                    alt={logo.alt}
+                    className={`${logo.height} w-auto object-contain grayscale opacity-60 hover:opacity-100 hover:grayscale-0 transition-all duration-300`}
+                  />
+                  {logo.label && (
+                    <div className="whitespace-nowrap">
+                      <span className="block text-sm font-semibold text-gray-600">
+                        {logo.label}
+                      </span>
+                      {logo.sublabel && (
+                        <span className="block text-xs text-gray-500">
+                          {logo.sublabel}
+                        </span>
+                      )}
+                    </div>
+                  )}
+                </div>
               ))}
             </div>
           </div>
@@ -244,21 +258,83 @@ export default function Home() {
           </div>
 
           {/* Confirmed Sponsors */}
-          <div className="flex flex-wrap justify-center items-center gap-12 py-8">
-            <div className="flex items-center gap-4 bg-white px-8 py-6 shadow-md border border-gray-100">
-              <img
-                src="/uom-logo.png"
-                alt="University of Moratuwa"
-                className="h-20 w-20 object-contain flex-shrink-0"
-              />
-              <div className="text-left">
-                <div className="text-2xl font-bold text-[#8B1A2B] leading-tight">
-                  University of Moratuwa
+          <div className="flex flex-col items-center gap-10 py-8">
+            <div className="flex flex-wrap justify-center items-start gap-8">
+              {[
+                {
+                  name: "WIA",
+                  logo: "/WIA.jpg",
+                  tier: "Gold Sponsor",
+                  to: "#C9971F"
+                }
+              ].map((sponsor) => (
+                <div
+                  key={sponsor.name}
+                  className="relative w-72 rounded-2xl overflow-hidden flex flex-col ring-2 ring-amber-400 transition-transform duration-300 hover:scale-[1.03]"
+                  style={{
+                    background: `linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, ${sponsor.to} 100%)`,
+                    boxShadow: '0 20px 45px -12px rgba(201,151,31,0.55)'
+                  }}
+                >
+                  <div className="flex items-center justify-center pt-9 pb-6 px-6">
+                    <div className="bg-white rounded-xl shadow-sm p-4 flex items-center justify-center">
+                      <img src={sponsor.logo} alt={sponsor.name} className="h-32 w-auto max-w-[220px] object-contain" />
+                    </div>
+                  </div>
+                  <div className="px-6 pb-9 pt-2 text-center">
+                    <div className="text-white font-bold text-xl leading-tight drop-shadow-sm">
+                      {sponsor.name}
+                    </div>
+                    {sponsor.tier && (
+                      <span className="inline-flex items-center gap-1.5 mt-3 bg-white/25 border border-white/50 text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full">
+                        <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M10 2l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 14.27l-4.77 2.44.91-5.32-3.87-3.77 5.34-.78L10 2z" />
+                        </svg>
+                        {sponsor.tier}
+                      </span>
+                    )}
+                  </div>
                 </div>
-                <div className="text-base text-gray-700">
-                  Faculty of Graduate Studies
+              ))}
+            </div>
+
+            <div className="flex flex-wrap justify-center items-start gap-8">
+              {[
+                {
+                  name: "Coca-Cola",
+                  logo: "/coca-cola.webp",
+                  tier: "Beverage Partner",
+                  to: "#E4002B"
+                },
+                {
+                  name: "BuildUPS Consultancy",
+                  logo: "/buildups.jfif",
+                  tier: "Banner Partner",
+                  to: "#5B21B6"
+                }
+              ].map((sponsor) => (
+                <div
+                  key={sponsor.name}
+                  className="w-60 rounded-2xl shadow-lg border border-gray-100 overflow-hidden flex flex-col"
+                  style={{ background: `linear-gradient(to bottom, #ffffff 0%, #ffffff 45%, ${sponsor.to} 100%)` }}
+                >
+                  <div className="flex items-center justify-center pt-8 pb-6 px-6">
+                    <div className="bg-white rounded-xl shadow-sm p-3 flex items-center justify-center">
+                      <img src={sponsor.logo} alt={sponsor.name} className="h-28 w-auto max-w-[200px] object-contain" />
+                    </div>
+                  </div>
+                  <div className="px-6 pb-8 pt-2 text-center">
+                    <div className="text-white font-bold text-lg leading-tight drop-shadow-sm">
+                      {sponsor.name}
+                    </div>
+                    {sponsor.tier && (
+                      <span className="inline-block mt-3 bg-white/20 border border-white/40 text-white text-xs font-semibold px-4 py-1.5 rounded-full">
+                        {sponsor.tier}
+                      </span>
+                    )}
+                  </div>
                 </div>
-              </div>
+              ))}
             </div>
           </div>
 
