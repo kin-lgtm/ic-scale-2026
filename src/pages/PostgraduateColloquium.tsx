@@ -121,7 +121,7 @@ export default function PostgraduateColloquium() {
                     </svg>
                     <div>
                       <p className="font-semibold">Date:</p>
-                      <p>November 26, 2026</p>
+                      <p>November 21, 2026</p>
                     </div>
                   </div>
                   <div className="flex items-start">

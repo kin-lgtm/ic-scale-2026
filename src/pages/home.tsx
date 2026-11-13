@@ -301,6 +301,12 @@ export default function Home() {
             <div className="flex flex-wrap justify-center items-start gap-8">
               {[
                 {
+                  name: "English Tea Shop",
+                  logo: "/english-tea-shop.png",
+                  tier: "Gift Partner",
+                  to: "#4B1E2F"
+                },
+                {
                   name: "Coca-Cola",
                   logo: "/coca-cola.webp",
                   tier: "Beverage Partner",
