@@ -315,7 +315,7 @@ export default function Home() {
                 {
                   name: "BuildUPS Consultancy",
                   logo: "/buildups.jfif",
-                  tier: "Banner Partner",
+                  tier: "Digital Partner",
                   to: "#5B21B6"
                 }
               ].map((sponsor) => (

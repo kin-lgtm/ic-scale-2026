@@ -80,7 +80,7 @@ export default function Program() {
             { id: '201', title: 'Production Efficiency Drivers in a Wood-Processing SME: An Employee-Centred Analysis', presenter: 'Katarzyna Antosz' },
             { id: '262', title: 'Optimizing the supply quantity of medicines in war-torn environments using fuzzy logic and risk factor identification', presenter: 'Upanshu Jha' },
             { id: '152', title: 'European Green Deal ESG Regulatory Landscape: Non-EU Agri-Food Exporters', presenter: 'Dinusha Suharshani' },
-            { id: '194', title: 'Operational Disruptions Faced by Ready-to-Eat Food Delivery Riders during Extreme Weather Events in Western Province, Sri Lanka', presenter: 'Ahinsani Silva' }
+            { id: '194', title: 'Operational Disruptions Faced by Ready-to-Eat Food Delivery Riders during Extreme Weather Events in Western Province, Sri Lanka', presenter: 'Ashinsani Silva' }
           ]
         }
       ]
