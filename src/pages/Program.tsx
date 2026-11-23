@@ -193,7 +193,7 @@ export default function Program() {
             { id: '203', title: 'Price Dynamics, Economic Shock Effects, And Forecasting of Wholesale Capsicum Prices in Sri Lanka: A Time Series Analysis (2000-2025)', presenter: 'Hashini Wathsala' },
             { id: '218', title: 'Developing a Demand Forecasting Framework Using Daily Price Volatility in Perishable Agri Food Supply Chain', presenter: 'Diluki Navanjana' },
             { id: '224', title: 'Distributionally Robust Inventory Optimization For Perishable Goods In Dual-Channel Warehouses Under Demand And Lead Time Uncertainty', presenter: 'Hasindya Dulmini' },
-            { id: '230', title: 'When Attribution and Causal Evidence Disagree: A Gated Explainable AI System for Demand Forecasting for a Sri Lankan Beverage Supply Chain', presenter: 'Thamindu Liyanage' },
+            { id: '230', title: 'When Attribution and Causal Evidence Disagree: A Gated Explainable AI System for Demand Forecasting for a Sri Lankan Beverage Supply Chain', presenter: 'Thamindu Gunasinghe' },
             { id: '236', title: 'Effects of Human-AI Forecasting System Framing on Trust, Judgmental Adjustments, and Forecast Accuracy', presenter: 'Saritha Goonathilaka' },
             { id: '248', title: 'Forecast – Driven Production Planning Under Volatility', presenter: 'Laksandhi Jayawardane' }
           ]
